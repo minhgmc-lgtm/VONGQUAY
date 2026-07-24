@@ -1,0 +1,6 @@
+{
+  "name": "Vòng Quay May Mắn - Lucky Wheel",
+  "description": "Ứng dụng vòng quay may mắn có trọng số, hỗ trợ tùy chỉnh danh sách, màu sắc, âm thanh và hiệu ứng mừng chiến thắng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
